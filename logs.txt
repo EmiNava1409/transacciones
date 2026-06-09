@@ -1,0 +1,22 @@
+[2026-05-30 13:44:34] Inicio de transacción
+[2026-05-30 13:44:34] Se descontaron $100 de la cuenta origen
+[2026-05-30 13:44:49] Se acreditaron $100 a la cuenta destino
+[2026-05-30 13:44:49] COMMIT ejecutado correctamente
+[2026-05-30 13:44:49] Conexión cerrada
+[2026-05-30 13:44:52] Inicio de transacción
+[2026-05-30 13:44:52] Se descontaron $100 de la cuenta origen
+[2026-05-30 13:44:53] ROLLBACK ejecutado por interrupción del usuario
+[2026-05-30 13:44:53] Conexión cerrada
+[2026-05-30 14:01:21] Inicio de transacción
+[2026-05-30 14:01:21] Se descontaron $100 de la cuenta origen
+[2026-05-30 14:01:36] Se acreditaron $100 a la cuenta destino
+[2026-05-30 14:01:36] COMMIT ejecutado correctamente
+[2026-05-30 14:01:36] Conexión cerrada
+[2026-05-30 14:04:24] Inicio de transacción
+[2026-05-30 14:04:24] Se descontaron $100 de la cuenta origen
+[2026-05-30 14:04:26] ROLLBACK ejecutado por interrupción del usuario
+[2026-05-30 14:04:26] Conexión cerrada
+[2026-06-02 08:16:52] Inicio de transacción
+[2026-06-02 08:16:52] Se descontaron $100 de la cuenta origen
+[2026-06-02 08:16:55] ROLLBACK ejecutado por interrupción del usuario
+[2026-06-02 08:16:55] Conexión cerrada
